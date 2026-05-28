@@ -1,0 +1,6 @@
+{
+  "name": "Expense Tracker",
+  "description": "An offline-first monthly expense tracker that categorizes your expenses automatically with visual charts, designed for logging items under 5 seconds.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
